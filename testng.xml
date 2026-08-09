@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="SalesforceLoginSuite">
+  <test name="LoginTests">
+    <classes>
+      <class name="com.salesforce.tests.ValidLoginTest"/>
+      <class name="com.salesforce.tests.InvalidLoginTest"/>
+    </classes>
+  </test>
+</suite>
